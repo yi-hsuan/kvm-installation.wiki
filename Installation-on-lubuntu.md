@@ -1,15 +1,13 @@
-Check system support
+### Check system support
 ```sh
 egrep -c '(vmx|svm)' /proc/cpuinfo
 ```
 The return value must greater than 0\
-\
-Install package
+### Install package
 ```sh
 sudo apt install qemu-kvm libvirt-clients libvirt-daemon-system bridge-utils virtinst libvirt-daemon virt-manager ovmf -y
 ```
-\
-Check libvirtd status
+### Check libvirtd status
 ```sh
 sudo systemctl status libvirtd.service
 ```
