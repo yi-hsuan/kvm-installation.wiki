@@ -1,4 +1,4 @@
-Tested with lubuntu 20.04.2 LTS
+Tested with Lubuntu 20.04.2 LTS
 ### Check system support
 ```sh
 egrep -c '(vmx|svm)' /proc/cpuinfo
